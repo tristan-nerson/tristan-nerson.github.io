@@ -43,6 +43,7 @@ I am currently preparing a new **Physical Acoustics** course with Prof. Romain F
 | [_Physica Scripta_](https://publishingsupport.iopscience.iop.org/journals/physica-scripta/about-physica-scripta/)                                        |           2 |             4 |
 | [_Physics of Fluids_](https://pubs.aip.org/aip/pof)                                                                                                      |           2 |             3 |
 | [_IEEE Transactions on Ultrasonics_](https://ieee-uffc.org/publication/t-uson)                                                                           |           1 |             2 |
+| [_Journal of Applied Physics_](https://pubs.aip.org/aip/jap)                                                                                             |           1 |             1 |
 
 ## Selected skills
 
